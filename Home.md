@@ -18,4 +18,4 @@ We aim to design a mobile application where people can sign up for events at com
 1. Part 1:
    * [team.txt](https://github.com/CMPUT301F24bubble/bubbletracks/blob/main/doc/team.txt)
 2. Part 2:
-   * Product Backlog 
+   * [Product Backlog](https://github.com/CMPUT301F24bubble/bubbletracks/wiki/Product-Backlog) 
