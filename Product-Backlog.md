@@ -1,0 +1,3 @@
+This page contains all of the user stories planned to be added to bubbletracks, sorted by highest risk level and story points. Future plans for implementing user stories (eg. in progress and planned updates) will be maintained in their own separate locations. To see a detailed view of user stories in progress, see our [project board](https://github.com/orgs/CMPUT301F24bubble/projects/1)
+
+We have assigned each user story a risk level from low-high, and story points on a scale from 1-7 based on an average of each member's interpretation of the user stories. This backlog is not final - expect the story points and risk levels to change as the project continues.
