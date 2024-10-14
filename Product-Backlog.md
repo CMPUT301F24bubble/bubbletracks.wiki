@@ -2,7 +2,7 @@ This page contains all of the user stories planned to be added to bubbletracks, 
 
 We have assigned each user story a risk level from low-high, and story points on a scale from 1-7 based on an average of each member's interpretation of the user stories. This backlog is not final - expect the story points and risk levels to change as the project continues.
 
-We aim to complete all the "High Risk" user stories as well as the organizer and entrant "Medium Risk" stories for a mid 
+All the "High Risk" user stories as well as the organizer and entrant "Medium Risk" stories will be released for the halfway check point.
 
 | **User Story Code** | **User Story Description**                                                                                                                                      | **Risk Level** | **Story Points** |
 |---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|------------------|
