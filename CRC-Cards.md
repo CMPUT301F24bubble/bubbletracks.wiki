@@ -161,7 +161,7 @@
 | displays a button and a flag of facilities that violate app policy |               |
 
 
-#Facility
+# Facility
 | Responsibilities           | Collaborators |
 |----------------------------|---------------|
 |                            |               |
@@ -169,7 +169,7 @@
 | Keeps facility location    |               |
 | Allowed to delete facility |               |
 
-#Event
+# Event
 | Responsibilities                        | Collaborators |
 |-----------------------------------------|---------------|
 |                                         |               |
