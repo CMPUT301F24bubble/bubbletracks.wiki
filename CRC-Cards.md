@@ -178,6 +178,7 @@
 | Keeps unique QR code                    | Notification  |
 | Keeps facility where it will take place | Invitation    |
 | Keeps image                             |               |
+| Keeps whether it needs geolocation      |               |
 | Allowed to delete event                 |               |
 | Send invitations to chosen entrants     |               |
 | Send notifications to rejected entrants |               |
