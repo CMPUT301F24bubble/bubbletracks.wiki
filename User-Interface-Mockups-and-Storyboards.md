@@ -1,6 +1,6 @@
 Pics will go here.
 # User Interface Mockups
-All UI images: [UIMockup.pdf](https://github.com/user-attachments/files/17385365/UIMockup.pdf)
+All UI images: [UIMockup.pdf] https://github.com/CMPUT301F24bubble/bubbletracks/blob/main/UIMockup.pdf
 ![Organizerslides drawio](https://github.com/user-attachments/assets/997c6549-2fff-4414-93e1-dfe00d4c868f)
 
 
