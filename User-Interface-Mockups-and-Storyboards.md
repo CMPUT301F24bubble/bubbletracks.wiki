@@ -1,8 +1,7 @@
-Pics will go here.
 # User Interface Mockups
-All UI images: [UIMockup.pdf] https://github.com/CMPUT301F24bubble/bubbletracks/blob/main/UIMockup.pdf
-![Organizerslides drawio](https://github.com/user-attachments/assets/997c6549-2fff-4414-93e1-dfe00d4c868f)
-
+All UI images:
+[UIMockup_All.pdf](https://github.com/user-attachments/files/17385431/UIMockup_All.pdf)
+![UIPreview](https://github.com/user-attachments/assets/8d021abe-d59e-42f3-9634-767856fd7684)
 
 # Storyboards
-![storyboards drawio](https://github.com/user-attachments/assets/9ba9b841-e50f-4f7e-b786-164da13a19c7)
+![Storyboards](https://github.com/user-attachments/assets/ac90ca24-2732-4da6-a95e-7b739755c32b)
