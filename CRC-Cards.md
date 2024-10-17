@@ -202,10 +202,16 @@
 | Display button for the entrant to accept or decline | Entrant       |
 |                                                     |               |
 
-# QR
+# QRGenerator
 | Responsibilities                 | Collaborators |
 |----------------------------------|---------------|
 | hold ability to create a QR code | Organizer     |
+|                                  |               |
+
+# QRScanner
+| Responsibilities                 | Collaborators |
+|----------------------------------|---------------|
+| holds the ability to scan a QR code | Organizer     |
 |                                  |               |
 
 
