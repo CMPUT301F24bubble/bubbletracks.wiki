@@ -211,7 +211,7 @@
 # QRScanner
 | Responsibilities                 | Collaborators |
 |----------------------------------|---------------|
-| holds the ability to scan a QR code | Organizer     |
+| holds the ability to scan a QR code | Entrant     |
 |                                  |               |
 
 
