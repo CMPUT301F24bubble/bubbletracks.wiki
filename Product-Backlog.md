@@ -15,7 +15,6 @@ US 01.05.02 | As an entrant, I want to be able to accept the invitation to regis
 US 01.05.03 | As an entrant, I want to be able to decline an invitation when chosen to participate in an event. | High | 2
 US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password. | High | 2
 US 02.05.02 | As an organizer, I want to set the system to sample a specified number of attendees to register for the event. | High | 2
-US 02.06.05 | As an organizer, I want to cancel entrants that declined signing up for the event. | High | 2
 US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | High | 1
 US 01.01.02 | As an entrant, I want to leave a waiting list for a specific event. | High | 1
 US 02.06.04 | As an organizer, I want to cancel entrants that did not sign up for the event. | High | 1
@@ -48,4 +47,7 @@ US 02.02.03 | As an organizer, I want to enable or disable the geolocation requi
 US 02.03.01 | As an organizer, I want to OPTIONALLY limit the number of entrants who can join my waiting list. | Low | 3
 US 01.02.02 | As an entrant, I want to update information such as name, email, and contact information on my profile. | Low | 2
 US 02.02.01 | As an organizer, I want to view the list of entrants who joined my event waiting list. | Low | 2
-US 02.06.03 | As an organizer, I want to see a list of all the canceled entrants. | Low | 2
+US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply | Low | 2
+US 02.06.02 | As an organizer I want to see a list of all the cancelled entrants | Low | 2
+US 02.06.03 | As an organizer, I want to see a final list of entrants who enrolled for the event. | Low | 2
+
