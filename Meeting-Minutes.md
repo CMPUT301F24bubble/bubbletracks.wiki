@@ -73,19 +73,23 @@ Everyone
  * Keep UML updated
  * Assign yourself to your user stories
  * Write tests maybe
+
 Gwen
  * Made the android studio, empty class files
  * Also doing the QR code scanner
+
 Chester
  * On the exam crunch
  * CRC has database connectors, UML does not
    * Gonna merge some CRC cards
   * Will make a Team Bubble Google drive
+
 Zoe
  * Should Entrants extend a User abstract class? Or should Organizer and Admin inherit from Entrant?
     * Ask Alex
  * lskdfj will do my user stories
     * might be naive implementations
+
 Sarah
  * On the exam crunch also
  * Doing 1.05.02 and 1.05.03  
