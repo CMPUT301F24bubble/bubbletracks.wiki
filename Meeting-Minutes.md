@@ -8,7 +8,7 @@ Stand up w/ Alex
 * Alex feedback
   * add more stuff as we go for part 3 and part 4, doesn't have to be detailed or complete for design
 
-### 2024-10-14
+## 2024-10-14
 Check-in for project part 2 deadline
 * Backlog good
   * Changed the thingy. added thingies.
