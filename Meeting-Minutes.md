@@ -66,7 +66,7 @@ Post-TA Meeting
  * Start with low-story point, high risk tasks
     * We assigned user stories in a backlog document (update: the backlog document contained story points and risk level in a table alongside an assignee; we migrated it to the project board)
 
-##2024-10-18
+## 2024-10-18
 Weekly meeting
 
 Everyone
