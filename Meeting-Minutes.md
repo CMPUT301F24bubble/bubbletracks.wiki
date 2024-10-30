@@ -1,0 +1,95 @@
+## 2024-10-8
+Stand up w/ Alex
+* what you’ve done
+* obstacles/issues
+* what you’re planning to work on
+
+* CRC and Storyboard is in the Wiki
+* Alex feedback
+  * add more stuff as we go for part 3 and part 4, doesn't have to be detailed or complete for design
+
+### 2024-10-14
+Check-in for project part 2 deadline
+* Backlog good
+  * Changed the thingy. added thingies.
+* CRC Cards
+  * Good
+* UI mockups
+  * not good
+  * People who are free tomorrow, meet on campus 9am to help UI peeps 
+ * Stick around after TA lab meeting to plan/solidify plan for part 3
+
+Weekly meetings: Friday at 12pm
+
+## 2024-10-15
+Stand up w/ Alex
+
+ * Part 2 will be marked by Tuesday
+ * Part 3 - Alex on grading
+    * Keep CRC cards and storyboards updated
+    * Do the easiest stories first to optimize story points
+ 1. Addressing feedback
+ 2. Code base
+    * Functional app, matches progress
+ 3. Code documentation
+    * Include headers saying what they do; use CRC cards
+    * Include collaborators
+    * Indicate known issues/incomplete functionality to TA
+    * Javadoc
+ 4. Test cases
+    * No requirement for coverage, just something sensible that runs
+    * Could be 1 person assigned to this
+5. Object-Oriented Design
+    * UML diagram
+    * Don’t need to be too detailed about collaborators/descriptions
+    * Diagramming should be self-explanatory ideally
+6. Backlog
+    * Copy screenshots from mockups to issues
+    * Remember to update status; assign issues
+7. Update storyboard/UI Mockup
+    * Add or remove as necessary
+8. Sprint planning and reviews
+    * Show which user stories are in progress, completed (e.g. half of them)
+      * Make sure this is public
+    * Incorporate into Github
+    * Weekly meetings 👍
+    * Things you’ve finished👍
+9. Demonstration (to TA)
+    * Everyone has to talk
+    * Slides a plus (practice for part 4 demo)
+10. Tool use
+    * Use github
+    * “get those commits going” 👍
+
+Post-TA Meeting
+ * Assigning tasks
+ * Start with low-story point, high risk tasks
+    * We assigned user stories in a backlog document (update: the backlog document contained story points and risk level in a table alongside an assignee; we migrated it to the project board)
+
+##2024-10-18
+Weekly meeting
+
+Everyone
+ * Keep UML updated
+ * Assign yourself to your user stories
+ * Write tests maybe
+Gwen
+ * Made the android studio, empty class files
+ * Also doing the QR code scanner
+Chester
+ * On the exam crunch
+ * CRC has database connectors, UML does not
+   * Gonna merge some CRC cards
+  * Will make a Team Bubble Google drive
+Zoe
+ * Should Entrants extend a User abstract class? Or should Organizer and Admin inherit from Entrant?
+    * Ask Alex
+ * lskdfj will do my user stories
+    * might be naive implementations
+Sarah
+ * On the exam crunch also
+ * Doing 1.05.02 and 1.05.03  
+ * Will check in on Saturday Oct 19, 2024 @ 4, due date of: Sunday Oct 20, 2024 @ 4.
+
+
+INCOMPLETE, NEED TO COPY OVER FROM GOOGLE DOCS
