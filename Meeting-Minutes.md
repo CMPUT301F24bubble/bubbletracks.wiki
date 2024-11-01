@@ -182,9 +182,9 @@ Agenda
 ## 2024-10-29
 Standup with Alex
 
- * Gwen
-   * XML files galore
-   * Blocked on buttons
+Gwen
+ * XML files galore
+ * Blocked on buttons
 
 Zoe
  * Started on profile; entering data is mostly functional
@@ -200,6 +200,35 @@ Chester
 Alex's feedback
  * We're on pace :)
  * We should review our user stories; keep in-progress stories updated on GitHub
+
+Agenda
+ * Group programming session in CSC 1-40
+
+## 2024-11-01
+Stand-up
+
+Zoe
+ * Migrated the meeting minutes to GitHub, added a placeholder function to get the current device ID
+ * A bit exhausted since our Tuesday work block
+ * Need to:
+    * Connect the user profile to the database with Chester's new function
+    * Merge with main
+    * Figure out how to effectively implement that getDeviceID method in mainActivity
+    * Gonna do the notification toggle user story
+      * A boolean connected to the UI checkbox on the profile page.
+
+Erza
+
+Gwen
+
+Sarah
+
+Samyak
+
+Chester
+
+Agenda
+ * User story timeline review
 
 
 ## Bottom of page
