@@ -231,6 +231,7 @@ Gwen
     * Will write documentation of all the different files for others to use on git
     * Focus on just getting the scratch of everything done rather than aesthetics
     * Help with UML when done
+    * Write out discussion forum post for firebase payment
  
 Sarah
  * Lots of homework, haven't finished work
@@ -259,6 +260,7 @@ Chester
  * User story timeline review
  * Use calendar class
  * Look into discussion forum for firebase payments
+ * Walkthrough on the app - Tuesday
  * 
 
 ## Bottom of page
