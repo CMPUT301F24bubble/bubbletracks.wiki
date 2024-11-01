@@ -1,4 +1,4 @@
-[Go to bottom](https://github.com/CMPUT301F24bubble/bubbletracks/wiki/Meeting-Minutes/#bottom-of-page)
+[Go to most recent](https://github.com/CMPUT301F24bubble/bubbletracks/wiki/Meeting-Minutes/#bottom-of-page)
 
 ## 2024-10-8
 Stand up w/ Alex
