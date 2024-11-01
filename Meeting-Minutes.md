@@ -1,4 +1,4 @@
-[Go to bottom](as for my scrum I'm gonna finish migrating the meeting minutes rn. Unfortunately I haven't done work )
+[Go to bottom](https://github.com/CMPUT301F24bubble/bubbletracks/wiki/Meeting-Minutes/#bottom-of-page)
 
 ## 2024-10-8
 Stand up w/ Alex
