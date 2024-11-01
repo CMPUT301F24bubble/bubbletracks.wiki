@@ -218,17 +218,47 @@ Zoe
       * A boolean connected to the UI checkbox on the profile page.
 
 Erza
+ * Working on notifications
+ * Two ways: Android studio vs database
+ * Android not working, now looking into using the database
+ * Need to:
+    * Search permissions
+    * More on notifs user stories
 
 Gwen
-
+ * XML files yay
+ * Need to
+    * Will write documentation of all the different files for others to use on git
+    * Focus on just getting the scratch of everything done rather than aesthetics
+    * Help with UML when done
+ 
 Sarah
+ * Lots of homework, haven't finished work
+ * Don't know how to format everything, which database relates to where
+ * Need to
+    * Finish the user stories by Saturday
+    * User Stories: Entrants accept and decline invitations
+    * Check Firebase lab
 
 Samyak
+ * Image uploading for event creation, works!
+ * Firebase image issues
+ * Need to do:
+    * Geolocation issues
+    * Figure out how to store images (have to put in a payment)
 
 Chester
+ * User stories done! Not merged yet. Can see a list of events to host!
+ * Some tests code done
+ * Calendar class for dates
+ * Need to do
+   * Edit events user story?
+
 
 **Agenda**
  * User story timeline review
-
+ * Use calendar class
+ * Look into discussion forum for firebase payments
+ * 
 
 ## Bottom of page
