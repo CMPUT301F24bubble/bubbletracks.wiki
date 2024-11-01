@@ -1,7 +1,7 @@
 [Go to most recent](https://github.com/CMPUT301F24bubble/bubbletracks/wiki/Meeting-Minutes/#bottom-of-page)
 
 ## 2024-10-8
-Stand up w/ Alex
+**Stand up w/ Alex**
 * what you’ve done
 * obstacles/issues
 * what you’re planning to work on
@@ -24,7 +24,7 @@ Check-in for project part 2 deadline
 Weekly meetings: Friday at 12pm
 
 ## 2024-10-15
-Stand up w/ Alex
+**Stand up w/ Alex**
 
  * Part 2 will be marked by Tuesday
  * Part 3 - Alex on grading
@@ -63,13 +63,13 @@ Stand up w/ Alex
     * Use github
     * “get those commits going” 👍
 
-Post-TA Meeting
+**Post-TA Meeting**
  * Assigning tasks
  * Start with low-story point, high risk tasks
     * We assigned user stories in a backlog document (update: the backlog document contained story points and risk level in a table alongside an assignee; we migrated it to the project board)
 
 ## 2024-10-18
-Weekly meeting
+**Weekly meeting**
 
 Everyone
  * Keep UML updated
@@ -108,7 +108,7 @@ Samyak
  * Aiming to have QR code done Tuesday, may need until Wednesday
 
 ## 2024-10-22
-Stand-up with(out) Alex (we couldn't hear each other to take meeting minutes)
+**Stand-up with(out) Alex** (we couldn't hear each other to take meeting minutes)
 
 Zoe
   * Not done, still acclimating to all of it
@@ -140,7 +140,7 @@ Advice from Alex
     * CRC cards: indicate fragments so we can reuse them (ex. event list accessed by both entrant and organizer)
 
 ## 2024-10-25
-Stand-up
+**Stand-up**
 
 Zoe
  * Closed Chester's PR and prepared the meeting agenda :)
@@ -173,14 +173,14 @@ Samyak
  * Unsure how to use database
    * new EntrantDB works
 
-Agenda
+**Agenda**
  * Assign new tasks
     * This can be self-directed
  * Do we want to migrate to the github?
    * e.g. meeting minutes, team values, that one project backlog google doc we have
 
 ## 2024-10-29
-Standup with Alex
+**Standup with Alex**
 
 Gwen
  * XML files galore
@@ -201,11 +201,11 @@ Alex's feedback
  * We're on pace :)
  * We should review our user stories; keep in-progress stories updated on GitHub
 
-Agenda
+**Agenda**
  * Group programming session in CSC 1-40
 
 ## 2024-11-01
-Stand-up
+**Stand-up**
 
 Zoe
  * Migrated the meeting minutes to GitHub, added a placeholder function to get the current device ID
@@ -227,7 +227,7 @@ Samyak
 
 Chester
 
-Agenda
+**Agenda**
  * User story timeline review
 
 
