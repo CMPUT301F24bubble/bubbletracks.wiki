@@ -97,8 +97,109 @@ Sarah
  * Doing 1.05.02 and 1.05.03  
  * Will check in on Saturday Oct 19, 2024 @ 4, due date of: Sunday Oct 20, 2024 @ 4.
 
+Erza
+ * Also chillin
+ * Will add functionality to sample from the waiting list
+   * working on lottery system
+ * Will look into notifications
+
+Samyak
+ * Chillin
+ * Aiming to have QR code done Tuesday, may need until Wednesday
+
+## 2024-10-22
+Stand-up with(out) Alex (we couldn't hear each other to take meeting minutes)
+
+Zoe
+  * Not done, still acclimating to all of it
+  * Profile page UI exists, is built on default project fragments
+Chester
+  * Lottery system has necessary functions; they're unused
+  * Stuck on how to get stuff from the fire base
+    * Asynchronicity causing issues
+Gwen
+ * Cancel entrants exists
+   * Did work on Chester's branch
+ * Able to sign up to events
+ * Cool XML stuff
+
+Samyak
+  * Will be done by Friday
+
+Erza
+  * Basically finished user story, but have a bug
+  * Not hooked up to database yet
+
+Advice from Alex
+ * Focus on collectively understanding the database (soon)
+ * Because we're assigning by user stories, all tasks include front end, controller, and backend
+ * Talk to each other more
+ * Don't assume other people have a better idea on how to implement something; if you have an idea, just do it
+ * Add information to user stories in the backlog
+ * Part 2 feedback
+    * CRC cards: indicate fragments so we can reuse them (ex. event list accessed by both entrant and organizer)
+
+## 2024-10-25
+Stand-up
+
+Zoe
+ * Closed Chester's PR and prepared the meeting agenda :)
+ * Work blocks/pair programming would be helpful, a bit lost
+ * Constructor for entrantDB
+ * Add priority and story points to the project board
+   * Migrate meeting minutes and the other thing
+
+Erza
+ * Midterm season baby
+ * Awaiting new assigned tasks
+
+Gwen
+ * Chillin
+ * Will do some work on Sunday
+ * Scheduled a 9am meeting to discuss CRC cards and program flow
+
+Sarah
+ * MIDTERM SEASON BABEY
+ * To-do: _join the organization_
+ * Planning to go to TA hours for help
+
+Chester
+ * User stories effectively done
+ * Unsure about how to chain between views and pass information
+   * Navgraphs???
+
+Samyak
+ * Basic event page, QR code generation
+ * Unsure how to use database
+   * new EntrantDB works
+
+Agenda
+ * Assign new tasks
+    * This can be self-directed
+ * Do we want to migrate to the github?
+   * e.g. meeting minutes, team values, that one project backlog google doc we have
+
+## 2024-10-29
+Standup with Alex
+
+ * Gwen
+   * XML files galore
+   * Blocked on buttons
+
+Zoe
+ * Started on profile; entering data is mostly functional
+    * Need to attach to database
+    * Taking notification toggle story
+ * Will migrate meeting minutes to GitHub and indicate our halfway-point stories to complete
+
+Chester
+ * Finished user stories for lottery stampling
+ * Decided to user an asynchronous firebase get method
+ * Going to work on the screen before lottery sampling
+
+Alex's feedback
+ * We're on pace :)
+ * We should review our user stories; keep in-progress stories updated on GitHub
+
 
 ### Bottom of page
-
-
-INCOMPLETE, NEED TO COPY OVER FROM GOOGLE DOCS
