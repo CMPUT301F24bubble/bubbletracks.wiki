@@ -1,3 +1,5 @@
+[Go to bottom](as for my scrum I'm gonna finish migrating the meeting minutes rn. Unfortunately I haven't done work )
+
 ## 2024-10-8
 Stand up w/ Alex
 * what you’ve done
@@ -94,6 +96,9 @@ Sarah
  * On the exam crunch also
  * Doing 1.05.02 and 1.05.03  
  * Will check in on Saturday Oct 19, 2024 @ 4, due date of: Sunday Oct 20, 2024 @ 4.
+
+
+### Bottom of page
 
 
 INCOMPLETE, NEED TO COPY OVER FROM GOOGLE DOCS
