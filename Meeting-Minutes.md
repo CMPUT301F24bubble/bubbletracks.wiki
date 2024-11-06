@@ -265,6 +265,10 @@ Chester
 ## 2024-11-05
 **Stand-up with Alex**
 
+
+Everyone work on 
+ * Javadoc comments
+ * UML 
 Gwen
  * Finished all the XML files (at least drafts) for all halfway US
     * Comments on what they do
@@ -272,10 +276,15 @@ Gwen
     * Include User Story numbers
 
 Sam
- * Did something. I can't hear him.
+ * Finished his event creation user stories, correlates to other ones user stories
+    * Will work on QR Scanner
+   
  
 Zoe
  * Added actual GUID; user profile updates database;
     * Still need to hook up the current user (dependent on database)
+
+Chester
+ * 
 
 ## Bottom of page
