@@ -285,6 +285,17 @@ Zoe
     * Still need to hook up the current user (dependent on database)
 
 Chester
- * 
+ * Doesn't know
+ * Puto
+
+Zoe gave up on meeting minutes. Its so hard to hear in here.
+
+Alex
+ * Finish everything for Friday, besides demo/demo materials
+ * Testing and documentation (JavaDoc) are worth a lot, as are UML
+    * This is separate from functionality
+
+Ursa
+ * Notification stuff
 
 ## Bottom of page
