@@ -294,6 +294,7 @@ Alex
  * Finish everything for Friday, besides demo/demo materials
  * Testing and documentation (JavaDoc) are worth a lot, as are UML
     * This is separate from functionality
+ * Hook up the app so he can mark it easily
 
 Ursa
  * Notification stuff
