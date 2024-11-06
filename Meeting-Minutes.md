@@ -261,6 +261,21 @@ Chester
  * Use calendar class
  * Look into discussion forum for firebase payments
  * Walkthrough on the app - Tuesday
- * 
+
+## 2024-11-05
+**Stand-up with Alex**
+
+Gwen
+ * Finished all the XML files (at least drafts) for all halfway US
+    * Comments on what they do
+    * Storyboard/Mockups have changed, will update
+    * Include User Story numbers
+
+Sam
+ * Did something. I can't hear him.
+ 
+Zoe
+ * Added actual GUID; user profile updates database;
+    * Still need to hook up the current user (dependent on database)
 
 ## Bottom of page
