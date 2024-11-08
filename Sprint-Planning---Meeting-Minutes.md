@@ -299,4 +299,44 @@ Alex
 Ursa
  * Notification stuff
 
+## 2024-11-08
+Project Checkpoint Meet-up
+
+1. Addressing feedback
+2. Code base
+    * Functional app, matches progress
+3. Code documentation
+    * Include headers saying what they do; use CRC cards
+    * Include collaborators
+    * Indicate known issues/incomplete functionality to TA
+    * Javadoc
+4. Test cases
+    * No requirement for coverage, just something sensible that runs
+    * Could be 1 person assigned to this
+5. Object-Oriented Design
+    * UML diagram
+    * Don’t need to be too detailed about collaborators/descriptions
+    * Diagramming should be self-explanatory ideally
+6. Backlog
+    * Copy screenshots from mockups to issues
+    * Remember to update status; assign issues
+7. Update storyboard/UI Mockup
+    * Add or remove as necessary
+8. Sprint planning and reviews
+    * Show which user stories are in progress, completed (e.g. half of them)
+      * Make sure this is public
+    * Incorporate into Github
+    * Weekly meetings 👍
+    * Things you’ve finished👍
+9. Demonstration (to TA)
+    * Everyone has to talk
+    * Slides a plus (practice for part 4 demo)
+10. Tool use
+    * Use github
+    * “get those commits going” 👍
+
+ * Bugs
+    * Profile Update doesn't do first and last name, has null for waitlist
+    * scanner have no back button
+
 ## Bottom of page
