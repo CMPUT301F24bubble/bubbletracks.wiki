@@ -23,3 +23,4 @@ We aim to design a mobile application where people can sign up for events at com
    * [CRC Cards](https://github.com/CMPUT301F24bubble/bubbletracks/wiki/CRC-Cards)
    * [User Interface Mockups and Storyboards](https://github.com/CMPUT301F24bubble/bubbletracks/wiki/User-Interface-Mockups-and-Storyboards)
 3. Part 3:
+   * [UML Class Diagram](https://github.com/CMPUT301F24bubble/bubbletracks/wiki/UML-Class-Diagram)
