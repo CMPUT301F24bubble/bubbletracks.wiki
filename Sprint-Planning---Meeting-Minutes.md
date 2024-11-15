@@ -342,7 +342,7 @@ Project Checkpoint Meet-up
 ## 2024-11-15
 Sprint Retrospective
 
-* Part 4 due Nov. 29; 
+* **Part 4 due Nov. 29**
 * Presentations immediately follow
 
 Zoe
