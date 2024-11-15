@@ -342,6 +342,56 @@ Project Checkpoint Meet-up
 ## 2024-11-15
 Sprint Retrospective
 
+* Part 4 due Nov. 29; 
+* Presentations immediately follow
+
+Zoe
+ * Lesson learned: don't underestimate how long things take
+ * We have a working app!
+ * Friday sucked but that's group projects
+
+Chester
+ * Get more done before deadline (user stories working)
+ * Leave time to polish
+ * Share the load more evenly
+ * App is okkkayy
+
+Gwen
+ * More of a buffer before deadline 
+ * Preferred more days to work together
+   * more collaboration
+ * Wanna get in on user stories
+ * Stick to deadlines for real for real
+ * Incentives system?
+
+Sam
+ * Happy with US, not with Java testing that wasn't done
+   * Lesson learned: don't underestimate how long testing takes
+ * Communication 🌈
+
+Erza
+ * Thursday Friday was a blur of mundane UML/JavaDocs
+ * Improve with self deadlines
+ * Pay attention to the auxiliary stuff
+
+Overview
+ * Everyone do their own UML/JavaDocs; don't accept PRs if they don't have them
+ * MVC architecture? Ask Alex
+ * Friday sprint start/stops
+ * Work blocks Thursday mornings (Gwen before 2, Zoe 11-12:30)
+ * Demo on a phone on Tuesday
+
+Tasks
+Zoe
+* Start presentation
+Gwen
+ * Work on Presentation
+Erza
+ * Work on presentation
+Everyone
+ * Rehearse demo Monday night
+
+For assignment of user stories, see project backlog
 
 
 ## Bottom of page
