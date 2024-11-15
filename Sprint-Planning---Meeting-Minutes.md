@@ -339,4 +339,9 @@ Project Checkpoint Meet-up
     * Profile Update doesn't do first and last name, has null for waitlist
     * scanner have no back button
 
+## 2024-11-15
+Sprint Retrospective
+
+
+
 ## Bottom of page
