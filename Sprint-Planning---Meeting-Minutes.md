@@ -382,12 +382,16 @@ Overview
  * Demo on a phone on Tuesday
 
 Tasks
+
 Zoe
 * Start presentation
+
 Gwen
  * Work on Presentation
+
 Erza
  * Work on presentation
+
 Everyone
  * Rehearse demo Monday night
 
