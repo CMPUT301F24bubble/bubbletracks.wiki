@@ -397,5 +397,30 @@ Everyone
 
 For assignment of user stories, see project backlog
 
+## 2024-11-19
+Demo and general meeting
+
+Zoe
+ * Worried abt finishing profile pictures - lets move our US deadline to Tuesday?
+ * 
+
+Chester
+ * Will be done by Friday anyways
+ * Adding a field for geolocation
+
+Gwen
+ * Still on the Admin-delete-powers stories
+
+Sarah
+ * Separation of admin, organizer, and entrant in UI
+ * US. Admin can browse events
+ * General UI tweaks
+
+Sam
+ * Also benefits from moving to Tuesday (done on Saturday?)
+
+Erza
+ * Notifications
+ * Entrant can receive, just need Organizer to send
 
 ## Bottom of page
