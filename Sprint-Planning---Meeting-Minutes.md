@@ -423,4 +423,31 @@ Erza
  * Notifications
  * Entrant can receive, just need Organizer to send
 
+## 2024-11-22
+Sprint meeting
+
+Zoe
+ * I don't deserve my smile cookie
+ * Can't do Friday workblock
+ * Added attribute, started dashboards but need to hook them up
+
+Sarah
+ * Big assignments/quizzes, still working
+ * Workblock sunday? Brown Butter Cafe?
+
+Erza
+ * notifications! Woo!
+   * edge cases dubious
+ * Working on testing
+
+Gwen
+ * Delete functionality is done! Just need to hook up to browsers
+
+Chester
+ * Wants to clear the data base
+ * Finished user stories about geolocation
+  * Simultaneously more and less work than expected
+  * Entrants are geo-located
+ * Available to work on other user stories or bugs
+
 ## Bottom of page
