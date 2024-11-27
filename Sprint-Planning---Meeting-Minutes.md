@@ -450,4 +450,36 @@ Chester
   * Entrants are geo-located
  * Available to work on other user stories or bugs
 
+## 2024-11-26
+Sprint meeting
+
+Chester
+ * turned Hosted Events into an activity
+ * uh the writer had technical difficulties here
+
+Gwen
+ * Can delete things, not images, waiting on other stories for implementation
+
+David
+ * looked into the codebase, checked back log
+ * will work on profile pics (yippee)
+
+Sarah
+ * Has some views
+ * Need to add Gwen's delete function
+ * Need help with events and what happens when the QR code is deleted
+ * Set events to the default image (to delete it)
+
+Sam
+ * Facilities page exists, changes to manage facility after 
+ * Can update event poster
+
+Sarah
+ * Notifications done
+ * Was waiting on Alex; 
+
+Zoe
+ * Done separation of roles
+ * Not started profiles
+
 ## Bottom of page
