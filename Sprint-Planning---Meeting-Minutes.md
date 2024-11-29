@@ -530,5 +530,8 @@ Sarah
  * Finished browsing
  * Will help with profile images
 
+Dave
+ * Can't make this meeting time, but we only had the one meeting left anyways
+
 
 ## Bottom of page
