@@ -451,7 +451,7 @@ Chester
  * Available to work on other user stories or bugs
 
 ## 2024-11-26
-Sprint meeting
+Lab/Sprint meeting
 
 Chester
  * turned Hosted Events into an activity
@@ -481,5 +481,54 @@ Sarah
 Zoe
  * Done separation of roles
  * Not started profiles
+
+## 2024-11-29
+Sprint Meeting
+
+ * Meet on Monday after 4(?) to practice demo, check cables
+
+Zoe
+ * Did the separation of roles
+  * Needs to set the role to organizer when creating facility
+ * Nothing on profile
+  * Will try so hard to finish profile today
+  * Want to work on animations and app icon
+  * Need to add Gwen's delete button (delete from actual storage?)
+
+Erza
+ * Focused on other stuff since Tuesday
+ * 2/6 US done
+  * Need to ask if we need custom notifications; automatic ones are good
+  * Verify if we need custom notifs or if Hazel said no
+
+Sam
+ * Uh, what did I do
+ * Finished all user stories, and javadocs and UML
+ * need to PR, then free
+ * fixed event bug, helped Zoe finished up separation of roles
+ * Need an edit facility
+ * Help zoe with profile
+
+Gwen
+ * Functions exist for real for real
+ * Changed a facility to a browser
+ * Made things pretty
+ * Can't delete things
+  * Zoe is sorry
+
+Chester
+ * Worked on invitations; had bugs w textviews (didnt display correctly)
+  * Now its not weird! Cringe is dead, Chester
+  * Shows declined, when you're invited, registered.... unless it doesn't? Need to check
+ * Below events show time and location
+ * When you click update button, you had to click twice, bc it didn't update after giving permissions
+ * Can't join events twice
+ * Need to PR; UML and JavaDocs
+ * Wanna work on bugs
+
+Sarah
+ * Finished browsing
+ * Will help with profile images
+
 
 ## Bottom of page
